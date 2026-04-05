@@ -468,6 +468,21 @@ Forms aur surveys ke liye 3 automation templates. AI-powered conversational inte
 
 ## FAQ
 
+### Is repository se main kya kar sakta hoon?
+
+Yeh repository aapko 280+ ready-to-use n8n automation templates ka tatkal access deti hai jo aap seedha apne n8n instance mein import kar sakte hain. Yahan kuch udaharan hain jo aap bana sakte hain:
+
+- **Email workflows automate karein** — AI se Gmail ya Outlook emails ko label, categorize, reply aur triage karein
+- **AI chatbots banayein** — Telegram, WhatsApp, Slack ya Discord par GPT-4, Claude ya Gemini se sanchalit conversational bots deploy karein
+- **Documents process karein** — Multimodal AI vision models ka upyog karke PDFs, invoices aur resumes se data extract karein
+- **Social media manage karein** — Instagram, Twitter/X aur LinkedIn par auto-post, captions generate, content schedule aur DMs ka jawab dein
+- **Databases connect karein** — Natural language mein PostgreSQL, MongoDB aur SQLite query karein, ya Pinecone aur Qdrant ke saath RAG pipelines chalayein
+- **Productivity tools integrate karein** — Notion, Airtable, Google Sheets aur dajanon anya apps ke beech data sync karein
+- **DevOps automations chalayein** — Webhooks ke zariye server updates trigger karein, systems monitor karein aur Docker containers manage karein
+- **AI research karein** — Web scrape karein, sentiment analyze karein, vector searches perform karein aur autonomous deep-research agents chalayein
+
+Har template ek JSON file hai. Ise download karein, n8n mein import karein, apne credentials add karein, aur aap minutes mein automation shuru kar sakte hain.
+
 ### Is repository se n8n template kaise import karein?
 
 Kisi bhi template ki `.json` file download karein. Apna n8n instance kholein (self-hosted ya [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe) par), Workflows par jaayein, "Import from File" par click karein, aur download ki gayi JSON file select karein. Workflow aapke editor mein configuration ke liye taiyaar dikhai dega. Workflow activate karne se pehle har connected service ke liye apne credentials add karne honge.

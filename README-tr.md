@@ -468,6 +468,21 @@ Bu koleksiyondaki en büyük kategori olan 39 adet yapay zeka araştırma, RAG v
 
 ## SSS
 
+### Bu depoyla ne yapabilirim?
+
+Bu depo, n8n örneğinize doğrudan aktarabileceğiniz 280'den fazla kullanıma hazır n8n otomasyon şablonuna anında erişim sağlar. Yapabileceğiniz şeylerin bir örneği:
+
+- **E-posta iş akışlarını otomatikleştirme** — Gmail veya Outlook e-postalarını yapay zeka ile etiketleme, kategorilendirme, yanıtlama ve önceliklendirme
+- **Yapay zeka sohbet botları oluşturma** — Telegram, WhatsApp, Slack veya Discord'da GPT-4, Claude veya Gemini destekli konuşma botları dağıtma
+- **Belge işleme** — Çok modlu yapay zeka görüş modelleri kullanarak PDF'lerden, faturalardan ve özgeçmişlerden veri çıkarma
+- **Sosyal medya yönetimi** — Instagram, Twitter/X ve LinkedIn'de otomatik paylaşım, açıklama oluşturma, içerik planlama ve DM'lere yanıt verme
+- **Veritabanlarını bağlama** — Doğal dil ile PostgreSQL, MongoDB ve SQLite sorgulama veya Pinecone ve Qdrant ile RAG işlem hatları çalıştırma
+- **Üretkenlik araçlarını entegre etme** — Notion, Airtable, Google Sheets ve düzinelerce diğer uygulama arasında veri senkronize etme
+- **DevOps otomasyonları çalıştırma** — Webhook'lar aracılığıyla sunucu güncellemelerini tetikleme, sistemleri izleme ve Docker konteynerlerini yönetme
+- **Yapay zeka araştırması yapma** — Web kazıma, duygu analizi, vektör araması ve otonom derin araştırma ajanları çalıştırma
+
+Her şablon bir JSON dosyasıdır. İndirin, n8n'e aktarın, kimlik bilgilerinizi ekleyin ve dakikalar içinde otomatikleştirmeye başlayın.
+
 ### Bu depodan bir n8n şablonunu nasıl içe aktarırım?
 
 Kullanmak istediğiniz şablonun `.json` dosyasını indirin. n8n örneğinizi (kendi sunucunuzda veya [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe) üzerinde) açın, Workflows bölümüne gidin, "Import from File" seçeneğine tıklayın ve indirdiğiniz JSON dosyasını seçin. İş akışı düzenleyicinizde yapılandırmaya hazır şekilde görünecektir. İş akışını etkinleştirmeden önce bağlı her hizmet için kendi kimlik bilgilerinizi eklemeniz gerekecektir.

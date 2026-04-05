@@ -468,6 +468,21 @@ Explorez 39 templates de recherche IA, RAG et analyse de donnees pour n8n -- la 
 
 ## FAQ
 
+### Que puis-je faire avec ce depot ?
+
+Ce depot vous donne un acces immediat a 280+ templates d'automatisation n8n prets a l'emploi que vous pouvez importer directement dans votre instance n8n. Voici quelques exemples de ce que vous pouvez creer :
+
+- **Automatiser les workflows email** — etiqueter, categoriser, repondre et trier les emails Gmail ou Outlook avec l'IA
+- **Creer des chatbots IA** — deployer des bots conversationnels sur Telegram, WhatsApp, Slack ou Discord alimentes par GPT-4, Claude ou Gemini
+- **Traiter des documents** — extraire des donnees de PDF, factures et CV avec des modeles IA multimodaux
+- **Gerer les reseaux sociaux** — publier automatiquement, generer des legendes, planifier du contenu et repondre aux DMs sur Instagram, Twitter/X et LinkedIn
+- **Connecter des bases de donnees** — interroger PostgreSQL, MongoDB et SQLite en langage naturel, ou executer des pipelines RAG avec Pinecone et Qdrant
+- **Integrer des outils de productivite** — synchroniser les donnees entre Notion, Airtable, Google Sheets et des dizaines d'autres apps
+- **Executer des automatisations DevOps** — declencher des mises a jour serveur, surveiller des systemes et gerer des conteneurs Docker via webhooks
+- **Conduire des recherches IA** — scraper le web, analyser les sentiments, effectuer des recherches vectorielles et lancer des agents de recherche approfondie autonomes
+
+Chaque template est un fichier JSON. Telechargez-le, importez-le dans n8n, ajoutez vos identifiants et vous automatisez en quelques minutes.
+
 ### Comment importer un template n8n depuis ce depot ?
 
 Telechargez le fichier `.json` du template que vous souhaitez utiliser. Ouvrez votre instance n8n (auto-hebergee ou sur [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), naviguez vers Workflows, cliquez sur "Importer depuis un fichier" et selectionnez le fichier JSON telecharge. Le workflow apparaitra dans votre editeur, pret a etre configure. Vous devrez ajouter vos propres identifiants pour chaque service connecte avant d'activer le workflow.

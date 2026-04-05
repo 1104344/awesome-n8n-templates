@@ -468,6 +468,21 @@
 
 ## 常见问题
 
+### 我可以用这个仓库做什么？
+
+该仓库为你提供 280+ 个即用型 n8n 自动化模板，可直接导入你的 n8n 实例。以下是你可以构建的部分示例：
+
+- **自动化邮件工作流** — 用 AI 对 Gmail 或 Outlook 邮件进行标注、分类、回复和分诊
+- **构建 AI 聊天机器人** — 在 Telegram、WhatsApp、Slack 或 Discord 上部署由 GPT-4、Claude 或 Gemini 驱动的对话机器人
+- **处理文档** — 使用多模态 AI 视觉模型从 PDF、发票和简历中提取数据
+- **管理社交媒体** — 在 Instagram、Twitter/X 和 LinkedIn 上自动发帖、生成配文、安排内容并回复私信
+- **连接数据库** — 用自然语言查询 PostgreSQL、MongoDB 和 SQLite，或使用 Pinecone 和 Qdrant 运行 RAG 管道
+- **整合生产力工具** — 在 Notion、Airtable、Google Sheets 和其他数十个应用之间同步数据
+- **运行 DevOps 自动化** — 通过 Webhook 触发服务器更新、监控系统并管理 Docker 容器
+- **开展 AI 研究** — 网页抓取、情感分析、向量搜索和运行自主深度研究智能体
+
+每个模板都是一个 JSON 文件。下载它，导入 n8n，添加凭据，几分钟内即可开始自动化。
+
 ### 如何从本仓库导入 n8n 模板？
 
 下载你想使用的模板的 `.json` 文件。打开你的 n8n 实例（自托管或 [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe) 均可），导航到 Workflows，点击 "Import from File"，然后选择下载的 JSON 文件。工作流将出现在你的编辑器中，可以直接配置使用。激活工作流前，你需要为每个连接的服务添加自己的凭据。

@@ -468,6 +468,21 @@ Explora 39 plantillas de investigacion con IA, RAG y analisis de datos para n8n 
 
 ## Preguntas Frecuentes
 
+### Que puedo hacer con este repositorio?
+
+Este repositorio te brinda acceso inmediato a mas de 280 plantillas de automatizacion n8n listas para usar que puedes importar directamente en tu instancia de n8n. Aqui hay una muestra de lo que puedes construir:
+
+- **Automatizar flujos de trabajo de correo** — etiquetar, categorizar, responder y clasificar correos de Gmail o Outlook con IA
+- **Construir chatbots de IA** — desplegar bots conversacionales en Telegram, WhatsApp, Slack o Discord impulsados por GPT-4, Claude o Gemini
+- **Procesar documentos** — extraer datos de PDFs, facturas y curriculos usando modelos de vision IA multimodal
+- **Gestionar redes sociales** — publicar automaticamente, generar leyendas, programar contenido y responder DMs en Instagram, Twitter/X y LinkedIn
+- **Conectar bases de datos** — consultar PostgreSQL, MongoDB y SQLite en lenguaje natural, o ejecutar pipelines RAG con Pinecone y Qdrant
+- **Integrar herramientas de productividad** — sincronizar datos entre Notion, Airtable, Google Sheets y docenas de otras apps
+- **Ejecutar automatizaciones DevOps** — desencadenar actualizaciones de servidor, monitorear sistemas y gestionar contenedores Docker via webhooks
+- **Realizar investigacion con IA** — hacer web scraping, analizar sentimientos, realizar busquedas vectoriales y ejecutar agentes de investigacion profunda autonomos
+
+Cada plantilla es un archivo JSON. Descargalo, importalo en n8n, agrega tus credenciales y estaras automatizando en minutos.
+
 ### Como importo una plantilla de n8n de este repositorio?
 
 Descarga el archivo `.json` de cualquier plantilla que desees usar. Abre tu instancia de n8n (ya sea autoalojada o en [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), navega a Workflows, haz clic en "Import from File" y selecciona el archivo JSON descargado. El flujo de trabajo aparecera en tu editor listo para configurar. Necesitaras agregar tus propias credenciales para cada servicio conectado antes de activar el flujo de trabajo.

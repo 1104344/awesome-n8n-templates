@@ -468,6 +468,21 @@ Explore 39 templates de pesquisa com IA, RAG e analise de dados para n8n -- a ma
 
 ## FAQ
 
+### O que posso fazer com este repositorio?
+
+Este repositorio oferece acesso imediato a mais de 280 templates de automacao n8n prontos para usar que voce pode importar diretamente na sua instancia n8n. Aqui esta uma amostra do que voce pode construir:
+
+- **Automatizar fluxos de e-mail** — rotular, categorizar, responder e fazer triagem de e-mails do Gmail ou Outlook com IA
+- **Construir chatbots de IA** — implantar bots conversacionais no Telegram, WhatsApp, Slack ou Discord alimentados por GPT-4, Claude ou Gemini
+- **Processar documentos** — extrair dados de PDFs, faturas e curriculos usando modelos de visao IA multimodal
+- **Gerenciar redes sociais** — publicar automaticamente, gerar legendas, programar conteudo e responder DMs no Instagram, Twitter/X e LinkedIn
+- **Conectar bancos de dados** — consultar PostgreSQL, MongoDB e SQLite em linguagem natural, ou executar pipelines RAG com Pinecone e Qdrant
+- **Integrar ferramentas de produtividade** — sincronizar dados entre Notion, Airtable, Google Sheets e dezenas de outros apps
+- **Executar automatizacoes DevOps** — acionar atualizacoes de servidor, monitorar sistemas e gerenciar containers Docker via webhooks
+- **Realizar pesquisas com IA** — fazer scraping da web, analisar sentimentos, realizar buscas vetoriais e executar agentes de pesquisa profunda autonomos
+
+Cada template e um arquivo JSON. Baixe-o, importe no n8n, adicione suas credenciais e voce estara automatizando em minutos.
+
 ### Como importo um template n8n deste repositorio?
 
 Baixe o arquivo `.json` de qualquer template que deseja usar. Abra sua instancia do n8n (auto-hospedada ou no [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), navegue ate Workflows, clique em "Import from File" e selecione o arquivo JSON baixado. O workflow aparecera no seu editor pronto para configuracao. Voce precisara adicionar suas proprias credenciais para cada servico conectado antes de ativar o workflow.

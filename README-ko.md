@@ -468,6 +468,21 @@ Instagram, Twitter/X, Reddit, YouTube, LinkedIn 등을 지원하는 10개의 소
 
 ## 자주 묻는 질문
 
+### 이 저장소로 무엇을 할 수 있나요?
+
+이 저장소는 n8n 인스턴스에 직접 가져올 수 있는 280개 이상의 즉시 사용 가능한 n8n 자동화 템플릿에 즉각적으로 액세스할 수 있게 해줍니다. 구축할 수 있는 것의 일부 예시입니다:
+
+- **이메일 워크플로우 자동화** — AI로 Gmail 또는 Outlook 이메일 레이블 지정, 분류, 답장, 분류 처리
+- **AI 챗봇 구축** — GPT-4, Claude 또는 Gemini로 구동되는 대화형 봇을 Telegram, WhatsApp, Slack 또는 Discord에 배포
+- **문서 처리** — 멀티모달 AI 비전 모델로 PDF, 청구서, 이력서에서 데이터 추출
+- **소셜 미디어 관리** — Instagram, Twitter/X, LinkedIn에서 자동 게시, 캡션 생성, 콘텐츠 일정 관리, DM 응답
+- **데이터베이스 연결** — 자연어로 PostgreSQL, MongoDB, SQLite 쿼리, 또는 Pinecone과 Qdrant로 RAG 파이프라인 실행
+- **생산성 도구 통합** — Notion, Airtable, Google Sheets 및 수십 개의 다른 앱 간 데이터 동기화
+- **DevOps 자동화 실행** — Webhook으로 서버 업데이트 트리거, 시스템 모니터링, Docker 컨테이너 관리
+- **AI 연구 수행** — 웹 스크래핑, 감성 분석, 벡터 검색, 자율 심층 연구 에이전트 실행
+
+각 템플릿은 JSON 파일입니다. 다운로드하고, n8n에 가져오고, 자격 증명을 추가하면 몇 분 안에 자동화를 시작할 수 있습니다.
+
 ### 이 저장소에서 n8n 템플릿을 어떻게 가져오나요?
 
 사용하려는 템플릿의 `.json` 파일을 다운로드하세요. n8n 인스턴스(자체 호스팅 또는 [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe))를 열고 Workflows로 이동한 다음 "Import from File"을 클릭하여 다운로드한 JSON 파일을 선택하세요. 워크플로우가 편집기에 나타나며 설정할 준비가 됩니다. 워크플로우를 활성화하기 전에 연결된 각 서비스의 자격 증명을 추가해야 합니다.

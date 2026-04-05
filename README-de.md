@@ -468,6 +468,21 @@ Entdecke 39 Vorlagen fuer KI-Forschung, RAG und Datenanalyse fuer n8n -- die gro
 
 ## FAQ
 
+### Was kann ich mit diesem Repository machen?
+
+Dieses Repository gibt dir sofortigen Zugang zu 280+ gebrauchsfertigen n8n-Automatisierungsvorlagen, die du direkt in deine n8n-Instanz importieren kannst. Hier sind Beispiele fuer das, was du bauen kannst:
+
+- **E-Mail-Workflows automatisieren** — Gmail- oder Outlook-E-Mails mit KI beschriften, kategorisieren, beantworten und priorisieren
+- **KI-Chatbots erstellen** — Konversations-Bots auf Telegram, WhatsApp, Slack oder Discord einsetzen, betrieben von GPT-4, Claude oder Gemini
+- **Dokumente verarbeiten** — Daten aus PDFs, Rechnungen und Lebenslaeufen mit multimodalen KI-Sichtmodellen extrahieren
+- **Social Media verwalten** — Automatisch posten, Bildunterschriften generieren, Inhalte planen und DMs auf Instagram, Twitter/X und LinkedIn beantworten
+- **Datenbanken verbinden** — PostgreSQL, MongoDB und SQLite per natuerlicher Sprache abfragen oder RAG-Pipelines mit Pinecone und Qdrant betreiben
+- **Produktivitaetstools integrieren** — Daten zwischen Notion, Airtable, Google Sheets und Dutzenden anderer Apps synchronisieren
+- **DevOps-Automatisierungen ausfuehren** — Serveraktualisierungen ausloesen, Systeme ueberwachen und Docker-Container per Webhook verwalten
+- **KI-Forschung betreiben** — Webseiten scrapen, Stimmungen analysieren, Vektorsuchen durchfuehren und autonome Deep-Research-Agenten starten
+
+Jede Vorlage ist eine JSON-Datei. Lade sie herunter, importiere sie in n8n, fuege deine Zugangsdaten hinzu, und du automatisierst innerhalb von Minuten.
+
 ### Wie importiere ich eine n8n-Vorlage aus diesem Repository?
 
 Lade die `.json`-Datei fuer die gewuenschte Vorlage herunter. Oeffne deine n8n-Instanz (entweder selbst gehostet oder auf [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), navigiere zu Workflows, klicke auf "Import from File" und waehle die heruntergeladene JSON-Datei aus. Der Workflow erscheint in deinem Editor und ist bereit zur Konfiguration. Du musst deine eigenen Zugangsdaten fuer jeden verbundenen Dienst hinzufuegen, bevor du den Workflow aktivierst.

@@ -468,6 +468,21 @@ Jelajahi 39 template riset AI, RAG, dan analisis data untuk n8n -- kategori terb
 
 ## FAQ
 
+### Apa yang bisa saya lakukan dengan repositori ini?
+
+Repositori ini memberi Anda akses instan ke 280+ template otomasi n8n siap pakai yang dapat langsung Anda impor ke instance n8n Anda. Berikut adalah contoh apa yang bisa Anda bangun:
+
+- **Otomasi alur kerja email** — beri label, kategorikan, balas, dan triase email Gmail atau Outlook dengan AI
+- **Bangun chatbot AI** — deploy bot percakapan di Telegram, WhatsApp, Slack, atau Discord yang didukung GPT-4, Claude, atau Gemini
+- **Proses dokumen** — ekstrak data dari PDF, faktur, dan resume menggunakan model AI visi multimodal
+- **Kelola media sosial** — auto-post, buat caption, jadwalkan konten, dan balas DM di Instagram, Twitter/X, dan LinkedIn
+- **Hubungkan database** — query PostgreSQL, MongoDB, dan SQLite menggunakan bahasa alami, atau jalankan pipeline RAG dengan Pinecone dan Qdrant
+- **Integrasikan alat produktivitas** — sinkronkan data antara Notion, Airtable, Google Sheets, dan puluhan aplikasi lainnya
+- **Jalankan otomasi DevOps** — picu pembaruan server, pantau sistem, dan kelola container Docker via webhook
+- **Lakukan riset AI** — scrape web, analisis sentimen, lakukan pencarian vektor, dan jalankan agen riset mendalam otonom
+
+Setiap template adalah file JSON. Unduh, impor ke n8n, tambahkan kredensial Anda, dan Anda akan mengotomasi dalam hitungan menit.
+
 ### Bagaimana cara mengimpor template n8n dari repositori ini?
 
 Unduh file `.json` untuk template yang ingin Anda gunakan. Buka instance n8n Anda (baik self-hosted atau di [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), navigasikan ke Workflows, klik "Import from File," dan pilih file JSON yang telah diunduh. Workflow akan muncul di editor Anda siap untuk dikonfigurasi. Anda perlu menambahkan kredensial sendiri untuk setiap layanan yang terhubung sebelum mengaktifkan workflow.

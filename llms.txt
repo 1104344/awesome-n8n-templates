@@ -34,6 +34,17 @@ Awesome n8n Templates is an open-source collection of n8n workflow automation te
 4. Configure your credentials for each connected service
 5. Activate the workflow
 
+## What Can You Do With This?
+
+- Automate email workflows — label, categorize, reply to, and triage Gmail or Outlook emails with AI
+- Build AI chatbots — deploy conversational bots on Telegram, WhatsApp, Slack, or Discord powered by GPT-4, Claude, or Gemini
+- Process documents — extract data from PDFs, invoices, and resumes using multimodal AI vision models
+- Manage social media — auto-post, generate captions, schedule content, and respond to DMs across Instagram, Twitter/X, and LinkedIn
+- Connect databases — query PostgreSQL, MongoDB, and SQLite using natural language, or run RAG pipelines with Pinecone and Qdrant
+- Integrate productivity tools — sync data between Notion, Airtable, Google Sheets, and dozens of other apps
+- Run DevOps automations — trigger server updates, monitor systems, and manage Docker containers via webhooks
+- Conduct AI research — scrape the web, analyze sentiment, perform vector searches, and run autonomous deep-research agents
+
 ## Documentation
 
 - [Full Template Catalog (English)](https://github.com/enescingoz/awesome-n8n-templates/blob/main/README.md)

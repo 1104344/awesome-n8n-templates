@@ -468,6 +468,21 @@ Esplora 39 template di ricerca AI, RAG e analisi dati per n8n -- la categoria pi
 
 ## FAQ
 
+### Cosa posso fare con questo repository?
+
+Questo repository ti offre accesso immediato a 280+ template di automazione n8n pronti all'uso che puoi importare direttamente nella tua istanza n8n. Ecco alcuni esempi di quello che puoi costruire:
+
+- **Automatizzare i flussi di lavoro email** — etichettare, categorizzare, rispondere e smistare email di Gmail o Outlook con l'IA
+- **Costruire chatbot IA** — distribuire bot conversazionali su Telegram, WhatsApp, Slack o Discord alimentati da GPT-4, Claude o Gemini
+- **Elaborare documenti** — estrarre dati da PDF, fatture e curriculum usando modelli di visione IA multimodale
+- **Gestire i social media** — pubblicare automaticamente, generare didascalie, pianificare contenuti e rispondere ai DM su Instagram, Twitter/X e LinkedIn
+- **Connettere database** — interrogare PostgreSQL, MongoDB e SQLite in linguaggio naturale, o eseguire pipeline RAG con Pinecone e Qdrant
+- **Integrare strumenti di produttivita** — sincronizzare dati tra Notion, Airtable, Google Sheets e decine di altre app
+- **Eseguire automatizzazioni DevOps** — attivare aggiornamenti server, monitorare sistemi e gestire container Docker tramite webhook
+- **Condurre ricerca IA** — fare web scraping, analizzare il sentiment, eseguire ricerche vettoriali e avviare agenti di ricerca approfondita autonomi
+
+Ogni template e un file JSON. Scaricalo, importalo in n8n, aggiungi le tue credenziali e sarai operativo in pochi minuti.
+
 ### Come importo un template n8n da questo repository?
 
 Scarica il file `.json` del template che desideri utilizzare. Apri la tua istanza n8n (self-hosted o su [n8n Cloud](https://n8n.partnerlinks.io/h1pwwf5m4toe)), vai su Workflows, clicca su "Import from File" e seleziona il file JSON scaricato. Il workflow apparira nel tuo editor pronto per la configurazione. Dovrai aggiungere le tue credenziali per ogni servizio collegato prima di attivare il workflow.
